@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/36637295/README.1.md)
+
 <div align="center">
 
 # Hi 👋, I’m Velmurugan A
