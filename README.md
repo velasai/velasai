@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  Hi 👋, I’m Velmurugan A(header.svg)
+ # Hi 👋, I’m Velmurugan A
 
 ### Data Analytics • Web Development
 📍 Coimbatore, India
