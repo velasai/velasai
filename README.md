@@ -26,12 +26,3 @@ I turn raw data into clear insights with Python, SQL and Power BI, and I build r
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-## 📂 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [Netflix Data Analysis](https://github.com/velasai/netflix-data-analysis) | Netflix content analysis | Python, SQL, Power BI |
-| [Sales Data Analytics](https://github.com/velasai/sales-data-analytics) | Sales data analysis | Python, SQL, Power BI |
-| [Perfumy](https://github.com/velasai/Perfumy-Project) | Responsive full-stack web project | HTML, CSS, JS, Python |
-| [My Portfolio](https://github.com/velasai/My-portfolio) | Personal portfolio | CSS |
